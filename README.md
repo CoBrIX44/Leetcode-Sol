@@ -639,6 +639,7 @@ in Data Structures & Algorithms.
 | [0094-binary-tree-inorder-traversal](https://github.com/CoBrIX44/Leetcode-Sol/tree/master/0094-binary-tree-inorder-traversal) |
 | [0095-unique-binary-search-trees-ii](https://github.com/CoBrIX44/Leetcode-Sol/tree/master/0095-unique-binary-search-trees-ii) |
 | [0096-unique-binary-search-trees](https://github.com/CoBrIX44/Leetcode-Sol/tree/master/0096-unique-binary-search-trees) |
+| [0098-validate-binary-search-tree](https://github.com/CoBrIX44/Leetcode-Sol/tree/master/0098-validate-binary-search-tree) |
 | [1569-number-of-ways-to-reorder-array-to-get-same-bst](https://github.com/CoBrIX44/Leetcode-Sol/tree/master/1569-number-of-ways-to-reorder-array-to-get-same-bst) |
 | [3331-find-subtree-sizes-after-changes](https://github.com/CoBrIX44/Leetcode-Sol/tree/master/3331-find-subtree-sizes-after-changes) |
 | [3841-palindromic-path-queries-in-a-tree](https://github.com/CoBrIX44/Leetcode-Sol/tree/master/3841-palindromic-path-queries-in-a-tree) |
@@ -655,6 +656,7 @@ in Data Structures & Algorithms.
 | ------- |
 | [0095-unique-binary-search-trees-ii](https://github.com/CoBrIX44/Leetcode-Sol/tree/master/0095-unique-binary-search-trees-ii) |
 | [0096-unique-binary-search-trees](https://github.com/CoBrIX44/Leetcode-Sol/tree/master/0096-unique-binary-search-trees) |
+| [0098-validate-binary-search-tree](https://github.com/CoBrIX44/Leetcode-Sol/tree/master/0098-validate-binary-search-tree) |
 | [1569-number-of-ways-to-reorder-array-to-get-same-bst](https://github.com/CoBrIX44/Leetcode-Sol/tree/master/1569-number-of-ways-to-reorder-array-to-get-same-bst) |
 ## Memoization
 |  |
@@ -667,6 +669,7 @@ in Data Structures & Algorithms.
 | [0094-binary-tree-inorder-traversal](https://github.com/CoBrIX44/Leetcode-Sol/tree/master/0094-binary-tree-inorder-traversal) |
 | [0095-unique-binary-search-trees-ii](https://github.com/CoBrIX44/Leetcode-Sol/tree/master/0095-unique-binary-search-trees-ii) |
 | [0096-unique-binary-search-trees](https://github.com/CoBrIX44/Leetcode-Sol/tree/master/0096-unique-binary-search-trees) |
+| [0098-validate-binary-search-tree](https://github.com/CoBrIX44/Leetcode-Sol/tree/master/0098-validate-binary-search-tree) |
 | [1569-number-of-ways-to-reorder-array-to-get-same-bst](https://github.com/CoBrIX44/Leetcode-Sol/tree/master/1569-number-of-ways-to-reorder-array-to-get-same-bst) |
 ## Fermat's Little Theorem
 |  |
@@ -685,6 +688,7 @@ in Data Structures & Algorithms.
 | ------- |
 | [0079-word-search](https://github.com/CoBrIX44/Leetcode-Sol/tree/master/0079-word-search) |
 | [0094-binary-tree-inorder-traversal](https://github.com/CoBrIX44/Leetcode-Sol/tree/master/0094-binary-tree-inorder-traversal) |
+| [0098-validate-binary-search-tree](https://github.com/CoBrIX44/Leetcode-Sol/tree/master/0098-validate-binary-search-tree) |
 | [1254-number-of-closed-islands](https://github.com/CoBrIX44/Leetcode-Sol/tree/master/1254-number-of-closed-islands) |
 | [1267-count-servers-that-communicate](https://github.com/CoBrIX44/Leetcode-Sol/tree/master/1267-count-servers-that-communicate) |
 | [3331-find-subtree-sizes-after-changes](https://github.com/CoBrIX44/Leetcode-Sol/tree/master/3331-find-subtree-sizes-after-changes) |

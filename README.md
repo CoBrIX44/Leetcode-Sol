@@ -471,6 +471,7 @@ in Data Structures & Algorithms.
 | [0101-symmetric-tree](https://github.com/CoBrIX44/Leetcode-Sol/tree/master/0101-symmetric-tree) |
 | [0102-binary-tree-level-order-traversal](https://github.com/CoBrIX44/Leetcode-Sol/tree/master/0102-binary-tree-level-order-traversal) |
 | [0103-binary-tree-zigzag-level-order-traversal](https://github.com/CoBrIX44/Leetcode-Sol/tree/master/0103-binary-tree-zigzag-level-order-traversal) |
+| [0104-maximum-depth-of-binary-tree](https://github.com/CoBrIX44/Leetcode-Sol/tree/master/0104-maximum-depth-of-binary-tree) |
 | [0301-remove-invalid-parentheses](https://github.com/CoBrIX44/Leetcode-Sol/tree/master/0301-remove-invalid-parentheses) |
 | [1096-brace-expansion-ii](https://github.com/CoBrIX44/Leetcode-Sol/tree/master/1096-brace-expansion-ii) |
 | [1202-smallest-string-with-swaps](https://github.com/CoBrIX44/Leetcode-Sol/tree/master/1202-smallest-string-with-swaps) |
@@ -657,6 +658,7 @@ in Data Structures & Algorithms.
 | [0101-symmetric-tree](https://github.com/CoBrIX44/Leetcode-Sol/tree/master/0101-symmetric-tree) |
 | [0102-binary-tree-level-order-traversal](https://github.com/CoBrIX44/Leetcode-Sol/tree/master/0102-binary-tree-level-order-traversal) |
 | [0103-binary-tree-zigzag-level-order-traversal](https://github.com/CoBrIX44/Leetcode-Sol/tree/master/0103-binary-tree-zigzag-level-order-traversal) |
+| [0104-maximum-depth-of-binary-tree](https://github.com/CoBrIX44/Leetcode-Sol/tree/master/0104-maximum-depth-of-binary-tree) |
 | [1569-number-of-ways-to-reorder-array-to-get-same-bst](https://github.com/CoBrIX44/Leetcode-Sol/tree/master/1569-number-of-ways-to-reorder-array-to-get-same-bst) |
 | [3331-find-subtree-sizes-after-changes](https://github.com/CoBrIX44/Leetcode-Sol/tree/master/3331-find-subtree-sizes-after-changes) |
 | [3841-palindromic-path-queries-in-a-tree](https://github.com/CoBrIX44/Leetcode-Sol/tree/master/3841-palindromic-path-queries-in-a-tree) |
@@ -694,6 +696,7 @@ in Data Structures & Algorithms.
 | [0101-symmetric-tree](https://github.com/CoBrIX44/Leetcode-Sol/tree/master/0101-symmetric-tree) |
 | [0102-binary-tree-level-order-traversal](https://github.com/CoBrIX44/Leetcode-Sol/tree/master/0102-binary-tree-level-order-traversal) |
 | [0103-binary-tree-zigzag-level-order-traversal](https://github.com/CoBrIX44/Leetcode-Sol/tree/master/0103-binary-tree-zigzag-level-order-traversal) |
+| [0104-maximum-depth-of-binary-tree](https://github.com/CoBrIX44/Leetcode-Sol/tree/master/0104-maximum-depth-of-binary-tree) |
 | [1569-number-of-ways-to-reorder-array-to-get-same-bst](https://github.com/CoBrIX44/Leetcode-Sol/tree/master/1569-number-of-ways-to-reorder-array-to-get-same-bst) |
 ## Fermat's Little Theorem
 |  |
@@ -716,6 +719,7 @@ in Data Structures & Algorithms.
 | [0099-recover-binary-search-tree](https://github.com/CoBrIX44/Leetcode-Sol/tree/master/0099-recover-binary-search-tree) |
 | [0100-same-tree](https://github.com/CoBrIX44/Leetcode-Sol/tree/master/0100-same-tree) |
 | [0101-symmetric-tree](https://github.com/CoBrIX44/Leetcode-Sol/tree/master/0101-symmetric-tree) |
+| [0104-maximum-depth-of-binary-tree](https://github.com/CoBrIX44/Leetcode-Sol/tree/master/0104-maximum-depth-of-binary-tree) |
 | [1202-smallest-string-with-swaps](https://github.com/CoBrIX44/Leetcode-Sol/tree/master/1202-smallest-string-with-swaps) |
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/CoBrIX44/Leetcode-Sol/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
 | [1254-number-of-closed-islands](https://github.com/CoBrIX44/Leetcode-Sol/tree/master/1254-number-of-closed-islands) |

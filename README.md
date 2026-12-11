@@ -361,6 +361,7 @@ in Data Structures & Algorithms.
 | [0086-partition-list](https://github.com/CoBrIX44/Leetcode-Sol/tree/master/0086-partition-list) |
 | [0092-reverse-linked-list-ii](https://github.com/CoBrIX44/Leetcode-Sol/tree/master/0092-reverse-linked-list-ii) |
 | [0109-convert-sorted-list-to-binary-search-tree](https://github.com/CoBrIX44/Leetcode-Sol/tree/master/0109-convert-sorted-list-to-binary-search-tree) |
+| [0114-flatten-binary-tree-to-linked-list](https://github.com/CoBrIX44/Leetcode-Sol/tree/master/0114-flatten-binary-tree-to-linked-list) |
 ## Recursion
 |  |
 | ------- |
@@ -480,6 +481,7 @@ in Data Structures & Algorithms.
 | [0084-largest-rectangle-in-histogram](https://github.com/CoBrIX44/Leetcode-Sol/tree/master/0084-largest-rectangle-in-histogram) |
 | [0085-maximal-rectangle](https://github.com/CoBrIX44/Leetcode-Sol/tree/master/0085-maximal-rectangle) |
 | [0094-binary-tree-inorder-traversal](https://github.com/CoBrIX44/Leetcode-Sol/tree/master/0094-binary-tree-inorder-traversal) |
+| [0114-flatten-binary-tree-to-linked-list](https://github.com/CoBrIX44/Leetcode-Sol/tree/master/0114-flatten-binary-tree-to-linked-list) |
 | [0678-valid-parenthesis-string](https://github.com/CoBrIX44/Leetcode-Sol/tree/master/0678-valid-parenthesis-string) |
 | [0856-score-of-parentheses](https://github.com/CoBrIX44/Leetcode-Sol/tree/master/0856-score-of-parentheses) |
 | [0921-minimum-add-to-make-parentheses-valid](https://github.com/CoBrIX44/Leetcode-Sol/tree/master/0921-minimum-add-to-make-parentheses-valid) |
@@ -700,6 +702,7 @@ in Data Structures & Algorithms.
 | [0111-minimum-depth-of-binary-tree](https://github.com/CoBrIX44/Leetcode-Sol/tree/master/0111-minimum-depth-of-binary-tree) |
 | [0112-path-sum](https://github.com/CoBrIX44/Leetcode-Sol/tree/master/0112-path-sum) |
 | [0113-path-sum-ii](https://github.com/CoBrIX44/Leetcode-Sol/tree/master/0113-path-sum-ii) |
+| [0114-flatten-binary-tree-to-linked-list](https://github.com/CoBrIX44/Leetcode-Sol/tree/master/0114-flatten-binary-tree-to-linked-list) |
 | [1569-number-of-ways-to-reorder-array-to-get-same-bst](https://github.com/CoBrIX44/Leetcode-Sol/tree/master/1569-number-of-ways-to-reorder-array-to-get-same-bst) |
 | [3331-find-subtree-sizes-after-changes](https://github.com/CoBrIX44/Leetcode-Sol/tree/master/3331-find-subtree-sizes-after-changes) |
 | [3841-palindromic-path-queries-in-a-tree](https://github.com/CoBrIX44/Leetcode-Sol/tree/master/3841-palindromic-path-queries-in-a-tree) |
@@ -749,6 +752,7 @@ in Data Structures & Algorithms.
 | [0111-minimum-depth-of-binary-tree](https://github.com/CoBrIX44/Leetcode-Sol/tree/master/0111-minimum-depth-of-binary-tree) |
 | [0112-path-sum](https://github.com/CoBrIX44/Leetcode-Sol/tree/master/0112-path-sum) |
 | [0113-path-sum-ii](https://github.com/CoBrIX44/Leetcode-Sol/tree/master/0113-path-sum-ii) |
+| [0114-flatten-binary-tree-to-linked-list](https://github.com/CoBrIX44/Leetcode-Sol/tree/master/0114-flatten-binary-tree-to-linked-list) |
 | [1569-number-of-ways-to-reorder-array-to-get-same-bst](https://github.com/CoBrIX44/Leetcode-Sol/tree/master/1569-number-of-ways-to-reorder-array-to-get-same-bst) |
 ## Fermat's Little Theorem
 |  |
@@ -776,6 +780,7 @@ in Data Structures & Algorithms.
 | [0111-minimum-depth-of-binary-tree](https://github.com/CoBrIX44/Leetcode-Sol/tree/master/0111-minimum-depth-of-binary-tree) |
 | [0112-path-sum](https://github.com/CoBrIX44/Leetcode-Sol/tree/master/0112-path-sum) |
 | [0113-path-sum-ii](https://github.com/CoBrIX44/Leetcode-Sol/tree/master/0113-path-sum-ii) |
+| [0114-flatten-binary-tree-to-linked-list](https://github.com/CoBrIX44/Leetcode-Sol/tree/master/0114-flatten-binary-tree-to-linked-list) |
 | [1202-smallest-string-with-swaps](https://github.com/CoBrIX44/Leetcode-Sol/tree/master/1202-smallest-string-with-swaps) |
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/CoBrIX44/Leetcode-Sol/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
 | [1254-number-of-closed-islands](https://github.com/CoBrIX44/Leetcode-Sol/tree/master/1254-number-of-closed-islands) |

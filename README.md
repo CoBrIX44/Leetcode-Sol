@@ -376,6 +376,7 @@ in Data Structures & Algorithms.
 | [0109-convert-sorted-list-to-binary-search-tree](https://github.com/CoBrIX44/Leetcode-Sol/tree/master/0109-convert-sorted-list-to-binary-search-tree) |
 | [0114-flatten-binary-tree-to-linked-list](https://github.com/CoBrIX44/Leetcode-Sol/tree/master/0114-flatten-binary-tree-to-linked-list) |
 | [0116-populating-next-right-pointers-in-each-node](https://github.com/CoBrIX44/Leetcode-Sol/tree/master/0116-populating-next-right-pointers-in-each-node) |
+| [0117-populating-next-right-pointers-in-each-node-ii](https://github.com/CoBrIX44/Leetcode-Sol/tree/master/0117-populating-next-right-pointers-in-each-node-ii) |
 ## Recursion
 |  |
 | ------- |
@@ -520,6 +521,7 @@ in Data Structures & Algorithms.
 | [0111-minimum-depth-of-binary-tree](https://github.com/CoBrIX44/Leetcode-Sol/tree/master/0111-minimum-depth-of-binary-tree) |
 | [0112-path-sum](https://github.com/CoBrIX44/Leetcode-Sol/tree/master/0112-path-sum) |
 | [0116-populating-next-right-pointers-in-each-node](https://github.com/CoBrIX44/Leetcode-Sol/tree/master/0116-populating-next-right-pointers-in-each-node) |
+| [0117-populating-next-right-pointers-in-each-node-ii](https://github.com/CoBrIX44/Leetcode-Sol/tree/master/0117-populating-next-right-pointers-in-each-node-ii) |
 | [0301-remove-invalid-parentheses](https://github.com/CoBrIX44/Leetcode-Sol/tree/master/0301-remove-invalid-parentheses) |
 | [1096-brace-expansion-ii](https://github.com/CoBrIX44/Leetcode-Sol/tree/master/1096-brace-expansion-ii) |
 | [1202-smallest-string-with-swaps](https://github.com/CoBrIX44/Leetcode-Sol/tree/master/1202-smallest-string-with-swaps) |
@@ -726,6 +728,7 @@ in Data Structures & Algorithms.
 | [0113-path-sum-ii](https://github.com/CoBrIX44/Leetcode-Sol/tree/master/0113-path-sum-ii) |
 | [0114-flatten-binary-tree-to-linked-list](https://github.com/CoBrIX44/Leetcode-Sol/tree/master/0114-flatten-binary-tree-to-linked-list) |
 | [0116-populating-next-right-pointers-in-each-node](https://github.com/CoBrIX44/Leetcode-Sol/tree/master/0116-populating-next-right-pointers-in-each-node) |
+| [0117-populating-next-right-pointers-in-each-node-ii](https://github.com/CoBrIX44/Leetcode-Sol/tree/master/0117-populating-next-right-pointers-in-each-node-ii) |
 | [1569-number-of-ways-to-reorder-array-to-get-same-bst](https://github.com/CoBrIX44/Leetcode-Sol/tree/master/1569-number-of-ways-to-reorder-array-to-get-same-bst) |
 | [3331-find-subtree-sizes-after-changes](https://github.com/CoBrIX44/Leetcode-Sol/tree/master/3331-find-subtree-sizes-after-changes) |
 | [3841-palindromic-path-queries-in-a-tree](https://github.com/CoBrIX44/Leetcode-Sol/tree/master/3841-palindromic-path-queries-in-a-tree) |
@@ -777,6 +780,7 @@ in Data Structures & Algorithms.
 | [0113-path-sum-ii](https://github.com/CoBrIX44/Leetcode-Sol/tree/master/0113-path-sum-ii) |
 | [0114-flatten-binary-tree-to-linked-list](https://github.com/CoBrIX44/Leetcode-Sol/tree/master/0114-flatten-binary-tree-to-linked-list) |
 | [0116-populating-next-right-pointers-in-each-node](https://github.com/CoBrIX44/Leetcode-Sol/tree/master/0116-populating-next-right-pointers-in-each-node) |
+| [0117-populating-next-right-pointers-in-each-node-ii](https://github.com/CoBrIX44/Leetcode-Sol/tree/master/0117-populating-next-right-pointers-in-each-node-ii) |
 | [1569-number-of-ways-to-reorder-array-to-get-same-bst](https://github.com/CoBrIX44/Leetcode-Sol/tree/master/1569-number-of-ways-to-reorder-array-to-get-same-bst) |
 ## Fermat's Little Theorem
 |  |
@@ -806,6 +810,7 @@ in Data Structures & Algorithms.
 | [0113-path-sum-ii](https://github.com/CoBrIX44/Leetcode-Sol/tree/master/0113-path-sum-ii) |
 | [0114-flatten-binary-tree-to-linked-list](https://github.com/CoBrIX44/Leetcode-Sol/tree/master/0114-flatten-binary-tree-to-linked-list) |
 | [0116-populating-next-right-pointers-in-each-node](https://github.com/CoBrIX44/Leetcode-Sol/tree/master/0116-populating-next-right-pointers-in-each-node) |
+| [0117-populating-next-right-pointers-in-each-node-ii](https://github.com/CoBrIX44/Leetcode-Sol/tree/master/0117-populating-next-right-pointers-in-each-node-ii) |
 | [1202-smallest-string-with-swaps](https://github.com/CoBrIX44/Leetcode-Sol/tree/master/1202-smallest-string-with-swaps) |
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/CoBrIX44/Leetcode-Sol/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
 | [1254-number-of-closed-islands](https://github.com/CoBrIX44/Leetcode-Sol/tree/master/1254-number-of-closed-islands) |
